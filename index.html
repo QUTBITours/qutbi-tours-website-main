@@ -3,6 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1930">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="geo.region" content="IN-MH">
+<meta name="geo.placename" content="Nashik">
+<meta property="og:site_name" content="Qutbi Tours &amp; Holidays">
+<link rel="preconnect" href="https://images.unsplash.com">
 <title>Travel Agency in Nashik | Qutbi Tours & Holidays</title>
 <meta name="description" content="Qutbi Tours & Holidays is Nashik's most trusted travel agency for visa services, international & domestic holiday packages, flights, hotels, honeymoon and corporate travel. Plan smarter, travel better.">
 <link rel="canonical" href="https://qtholidays.com/">
@@ -27,7 +33,7 @@
 {
   "@context":"https://schema.org",
   "@graph":[
-    {"@type":"TravelAgency","@id":"https://qtholidays.com/#org","name":"Qutbi Tours & Holidays","url":"https://qtholidays.com/","telephone":"+91-9028939352","priceRange":"₹₹","address":{"@type":"PostalAddress","streetAddress":"Shop no. 2, Greens Apartment Housing Society, Mumbai Naka, Bhagwant Nagar, Dr. Homi Bhabha Nagar","addressLocality":"Nashik","addressRegion":"Maharashtra","postalCode":"422001","addressCountry":"IN"},"areaServed":["Nashik","Maharashtra","India"]},
+    {"@type":"TravelAgency","@id":"https://qtholidays.com/#org","name":"Qutbi Tours & Holidays","url":"https://qtholidays.com/","telephone":"+91-9028939352","email":"qtholidays@gmail.com","priceRange":"₹₹","address":{"@type":"PostalAddress","streetAddress":"Shop no. 2, Greens Apartment Housing Society, Mumbai Naka, Bhagwant Nagar, Dr. Homi Bhabha Nagar","addressLocality":"Nashik","addressRegion":"Maharashtra","postalCode":"422001","addressCountry":"IN"},"areaServed":["Nashik","Mumbai","Maharashtra","India"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"10:00","closes":"20:00"}],"sameAs":["https://www.instagram.com/qutbi_tours_holidays/"]},
     {"@type":"WebSite","url":"https://qtholidays.com/","name":"Qutbi Tours & Holidays"},
     {"@type":"FAQPage","mainEntity":[
       {"@type":"Question","name":"Is Qutbi Tours & Holidays a registered travel agency in Nashik?","acceptedAnswer":{"@type":"Answer","text":"Yes. Qutbi Tours & Holidays is a fully registered, GST-registered, IATA-linked travel agency based in Nashik, Maharashtra."}},
@@ -135,6 +141,47 @@
     <span>IATA-Linked</span><span>TAFI Affiliated</span><span>GST Registered</span><span>ISO 9001 Aligned</span><span>MOT Guidelines</span><span>Amadeus · Galileo · Sabre</span>
   </div>
 </div>
+
+<!-- VIDEO TESTIMONIALS -->
+<section class="video-testimonial-section" aria-labelledby="video-testimonial-title">
+  <div class="container">
+    <span class="eyebrow">Real traveller reels</span>
+    <h2 id="video-testimonial-title">Watch what our customers have to say.</h2>
+    <p class="lead">The reels play silently as you browse. Tap any reel to watch it larger with sound.</p>
+    <div class="video-testimonials" data-video-testimonials>
+      <div class="reel-nav" aria-label="Video controls">
+        <button type="button" data-video-prev aria-label="Previous videos">&#8592;</button>
+        <button type="button" data-video-next aria-label="Next videos">&#8594;</button>
+      </div>
+      <div class="video-testimonial-track" data-video-track tabindex="0" aria-label="Customer video testimonials">
+        <article class="video-reel" data-video-id="customer-story-1">
+          <button class="video-testimonial-card" type="button" data-video-src="assets/videos/customer-story-1.mp4" aria-label="Play customer story 1 with sound">
+            <video src="assets/videos/customer-story-1.mp4" poster="assets/videos/customer-story-1.webp" preload="metadata" autoplay muted loop playsinline></video>
+            <span class="video-play" aria-hidden="true">&#128266;</span>
+          </button>
+        </article>
+        <article class="video-reel" data-video-id="customer-story-2">
+          <button class="video-testimonial-card" type="button" data-video-src="assets/videos/customer-story-2.mp4" aria-label="Play customer story 2 with sound">
+            <video src="assets/videos/customer-story-2.mp4" poster="assets/videos/customer-story-2.webp" preload="metadata" autoplay muted loop playsinline></video>
+            <span class="video-play" aria-hidden="true">&#128266;</span>
+          </button>
+        </article>
+        <article class="video-reel" data-video-id="customer-story-3">
+          <button class="video-testimonial-card" type="button" data-video-src="assets/videos/customer-story-3.mp4" aria-label="Play customer story 3 with sound">
+            <video src="assets/videos/customer-story-3.mp4" poster="assets/videos/customer-story-3.webp" preload="metadata" autoplay muted loop playsinline></video>
+            <span class="video-play" aria-hidden="true">&#128266;</span>
+          </button>
+        </article>
+        <article class="video-reel" data-video-id="customer-story-4">
+          <button class="video-testimonial-card" type="button" data-video-src="assets/videos/customer-story-4.mp4" aria-label="Play customer story 4 with sound">
+            <video src="assets/videos/customer-story-4.mp4" poster="assets/videos/customer-story-4.webp" preload="metadata" autoplay muted loop playsinline></video>
+            <span class="video-play" aria-hidden="true">&#128266;</span>
+          </button>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- SERVICES -->
 <section id="services">
@@ -386,6 +433,11 @@
   </div>
 </section>
 
+<dialog class="video-testimonial-dialog" data-video-dialog aria-label="Customer testimonial video">
+  <button class="video-dialog-close" type="button" data-video-close aria-label="Close video">&#215;</button>
+  <video controls playsinline data-video-player></video>
+</dialog>
+
 <!-- FAQ -->
 <section class="faq">
   <div class="container">
@@ -430,7 +482,7 @@
         </div>
         <p>Nashik's trusted travel agency for visas, international &amp; domestic holiday packages, flights, hotels, honeymoon and corporate travel. Serving India, UAE and the GCC.</p>
         <div class="footer-social">
-          <a href="#" aria-label="Instagram">📷</a>
+          <a href="https://www.instagram.com/qutbi_tours_holidays/" aria-label="Instagram">📷</a>
           <a href="#" aria-label="Facebook">f</a>
           <a href="#" aria-label="YouTube">▶</a>
           <a href="#" aria-label="LinkedIn">in</a>
